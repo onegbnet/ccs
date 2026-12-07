@@ -368,6 +368,9 @@ persists the preference via `Set-Cookie`.
   <script src=".../theme/client.min.js"></script>
 ```
 
+The script writes a sun / moon into the button. Add `data-static-icon`
+to the button to keep its own content instead.
+
 Your worker must:
 
 1. Parse the `theme` cookie at request time and substitute the
