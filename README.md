@@ -12,6 +12,13 @@ loader; just `<script>` / `<link>` tags.
 jsDelivr source. History is append-only — any historical commit's SHA
 stays resolvable on jsDelivr forever.
 
+## Static assets (npm)
+
+This repository holds code and CSS only. Fonts, the TeX engine and
+templates, and the site images are published as the npm package
+[`@pckgs/ccs`](https://www.npmjs.com/package/@pckgs/ccs), served through
+jsDelivr as `cdn.jsdelivr.net/npm/@pckgs/ccs@<version>/<folder>/<file>`.
+
 ## Install
 
 Reference each module via jsDelivr (`gh/onegbnet/ccs/<mod>/<file>` —
