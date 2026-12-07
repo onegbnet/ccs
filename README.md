@@ -205,7 +205,7 @@ native `<details>`, so it still opens without the script.
 ```html
 <link rel="stylesheet" href=".../edge-menu/style.min.css">
 
-<details class="edge-menu">                       <!-- data-side="left" | data-align="end" | data-idle="3000" -->
+<details class="edge-menu">                       <!-- data-side="left" | data-align="end" | data-layout="arc" | data-idle="3000" -->
   <summary aria-label="Menu">
     <svg class="edge-menu-when-closed">…</svg>    <!-- shown while closed -->
     <svg class="edge-menu-when-open">…</svg>      <!-- shown while open -->
@@ -220,6 +220,10 @@ native `<details>`, so it still opens without the script.
 <script src=".../edge-menu/client.min.js"></script>
 ```
 
+- `data-layout="arc"` — items fan out on a semicircle around the trigger
+  instead of stacking upward (CSS only, 1–6 items, radius
+  `--edge-menu-radius`). Needs the default vertical centring: ignored with
+  `data-align="end"`.
 - `data-idle` — milliseconds of inactivity before collapsing to the
   handle (default `3000`, `0` = never). Never collapses while open or
   while focus is inside.
